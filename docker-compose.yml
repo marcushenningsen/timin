@@ -12,7 +12,7 @@ services:
     restart: "no"
 
   timin_drupal:
-    image: drupal:10-php8.4-apache-bookworm
+    image: drupal:11-php8.4-apache-bookworm
     container_name: timin_drupal
     depends_on:
       - timin_mysql
