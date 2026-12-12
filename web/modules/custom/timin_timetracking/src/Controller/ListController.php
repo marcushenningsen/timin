@@ -9,6 +9,7 @@ use Drupal\Core\Cache\CacheableMetadata;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Datetime\DateFormatterInterface;
 use Drupal\Core\Entity\ContentEntityInterface;
+use Drupal\Core\Extension\ExtensionPathResolver;
 
 /**
  * Project and employee lists, rendered as DataTables (replaces two views).
@@ -19,11 +20,14 @@ final class ListController extends ControllerBase {
 
   /**
    * Edit icon from the admin theme, as used in the old views.
+   *
+   * Relative to the theme folder, which differs between environments.
    */
-  private const EDIT_ICON = '/themes/claro_timin/images/edit_20dp_0D6EFD_FILL0_wght400_GRAD0_opsz20.svg';
+  private const EDIT_ICON = 'images/edit_20dp_0D6EFD_FILL0_wght400_GRAD0_opsz20.svg';
 
   public function __construct(
     private readonly DateFormatterInterface $dateFormatter,
+    private readonly ExtensionPathResolver $extensionPathResolver,
   ) {}
 
   /**
@@ -188,7 +192,8 @@ final class ListController extends ControllerBase {
         '#type' => 'link',
         '#title' => [
           '#theme' => 'image',
-          '#uri' => self::EDIT_ICON,
+          // No leading slash: the image template adds the base path.
+          '#uri' => $this->extensionPathResolver->getPath('theme', 'claro_timin') . '/' . self::EDIT_ICON,
           '#alt' => $this->t('Edit @label', ['@label' => $entity->label()]),
         ],
         '#url' => $entity->toUrl('edit-form'),
