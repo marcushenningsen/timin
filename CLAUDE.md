@@ -5,6 +5,7 @@
   - web/modules/custom → /opt/drupal/web/modules/custom
   - web/themes/custom → /opt/drupal/web/themes/custom (theme: claro_timin)
   - config/sync → /opt/drupal/config/sync (config sync directory, `../config/sync` in settings.php)
+  - composer.json, composer.lock → /opt/drupal (a record of core/contrib versions, same as prod; deploy.sh does not run Composer)
 - Core, contrib and vendor live in a Docker volume. Never change them.
 
 ## Config management

@@ -23,6 +23,8 @@ services:
       - ./web/modules/custom:/opt/drupal/web/modules/custom
       - ./web/themes/custom:/opt/drupal/web/themes/custom
       - ./config:/opt/drupal/config                         # config sync (drush cex/cim)
+      - ./composer.json:/opt/drupal/composer.json           # contrib/core versions
+      - ./composer.lock:/opt/drupal/composer.lock
       - ./php/dev.ini:/usr/local/etc/php/conf.d/zz-dev.ini
     restart: "no"
 
