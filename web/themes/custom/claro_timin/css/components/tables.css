@@ -164,6 +164,24 @@ table.dataTable thead > tr > td.dt-orderable-desc:hover {
 	outline-offset: unset;
 }
 
+/* Sort arrows as CSS escapes (ASCII only), so they survive a browser that
+   reads the CSS aggregate in the wrong encoding. Same selectors as DataTables. */
+table.dataTable thead > tr > th.dt-orderable-asc .dt-column-order:before,
+table.dataTable thead > tr > th.dt-ordering-asc .dt-column-order:before,
+table.dataTable thead > tr > td.dt-orderable-asc .dt-column-order:before,
+table.dataTable thead > tr > td.dt-ordering-asc .dt-column-order:before {
+	content: "\25B2";
+	content: "\25B2" / "";
+}
+
+table.dataTable thead > tr > th.dt-orderable-desc .dt-column-order:after,
+table.dataTable thead > tr > th.dt-ordering-desc .dt-column-order:after,
+table.dataTable thead > tr > td.dt-orderable-desc .dt-column-order:after,
+table.dataTable thead > tr > td.dt-ordering-desc .dt-column-order:after {
+	content: "\25BC";
+	content: "\25BC" / "";
+}
+
 
 
 
