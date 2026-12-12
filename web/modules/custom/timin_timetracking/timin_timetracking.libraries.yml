@@ -3,8 +3,6 @@ datatables_core:
   css:
     base:
       /libraries/datatables/dataTables.dataTables.min.css: { minified: true }
-    theme:
-      css/timin-datatables.css: {}
   js:
     /libraries/datatables/dataTables.min.js: { minified: true }
   dependencies:
