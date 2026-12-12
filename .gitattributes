@@ -3,3 +3,7 @@
 
 # Exported Drupal config is read by Drush in Linux containers and on Strato.
 config/** text eol=lf
+
+# composer files are mounted into the Linux container and must match the servers.
+composer.json text eol=lf
+composer.lock text eol=lf
