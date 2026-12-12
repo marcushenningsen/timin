@@ -1,0 +1,11 @@
+uuid: 11f3ad0b-fc30-43ed-8b62-e8e8ef0d1a57
+langcode: en
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: timesheet.token
+label: Token
+description: ''
+targetEntityType: timesheet
+cache: true

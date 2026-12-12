@@ -1,0 +1,8 @@
+uuid: d6b18e4f-e145-4410-a96e-c70d14166fef
+langcode: de
+status: true
+dependencies: {  }
+id: medium_week
+label: 'Standard-Datum mittellang, mit Woche'
+locked: false
+pattern: 'l, j. F Y - K\WW'

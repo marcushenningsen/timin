@@ -1,0 +1,11 @@
+uuid: 082662d3-26a5-43c1-8af9-3e1863706127
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: timesheet.timesheet
+target_entity_type_id: timesheet
+target_bundle: timesheet
+default_langcode: zxx
+language_alterable: false

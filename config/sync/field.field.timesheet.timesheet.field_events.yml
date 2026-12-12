@@ -1,0 +1,25 @@
+uuid: e911fb70-a094-4ce2-a675-702d0aad7657
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_events
+  module:
+    - text
+    - timin_timetracking
+id: timesheet.timesheet.field_events
+field_name: field_events
+entity_type: timesheet
+bundle: timesheet
+label: Events
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 'Gerät: '
+    format: plain_text
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

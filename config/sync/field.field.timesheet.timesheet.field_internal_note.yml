@@ -1,0 +1,22 @@
+uuid: 8e20d1f8-30ec-4fd6-b830-65c6639cae12
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_internal_note
+  module:
+    - text
+    - timin_timetracking
+id: timesheet.timesheet.field_internal_note
+field_name: field_internal_note
+entity_type: timesheet
+bundle: timesheet
+label: 'Internal Note'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

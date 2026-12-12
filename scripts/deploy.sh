@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploys the custom code from ~/repos/timin to a site on Strato.
+# Deploys the custom code and the exported config from ~/repos/timin to a site on Strato.
 # Usage: deploy.sh staging|prod [--dry-run]
 set -euo pipefail          # stop at the first failing command
 set -x                     # print each command before running it
@@ -17,8 +17,17 @@ case "${1:-}" in
   prod)    SITE=~/timin.space ;;
   *) echo "Usage: deploy.sh staging|prod [--dry-run]"; exit 1 ;;
 esac
-DRUSH="/opt/RZphp84/bin/php-cli $SITE/vendor/drush/drush/drush.php -y"
+DRUSH_ASK="/opt/RZphp84/bin/php-cli $SITE/vendor/drush/drush/drush.php"
+DRUSH="$DRUSH_ASK -y"
 RSYNC="rsync -rlt --checksum --delete --itemize-changes"
+
+# settings.php of the site must point the config sync directory to
+# $SITE/config/sync, which this script fills from the repo (see DEPLOY.md).
+SYNC_SETTING=$(cd "$SITE/web" && $DRUSH status --field=config-sync)
+if [ -z "$SYNC_SETTING" ] || [ "$(cd "$SITE/web" && realpath -m "$SYNC_SETTING")" != "$(realpath -m "$SITE/config/sync")" ]; then
+  echo "config_sync_directory in settings.php is '$SYNC_SETTING', expected '../config/sync'. Stopping."
+  exit 1
+fi
 
 cd ~/repos/timin
 git pull --ff-only
@@ -26,6 +35,9 @@ git pull --ff-only
 if [ "${2:-}" = "--dry-run" ]; then
   $RSYNC --dry-run web/modules/custom/ "$SITE/web/modules/custom/"
   $RSYNC --dry-run web/themes/custom/  "$SITE/web/themes/custom/"
+  $RSYNC --dry-run config/sync/        "$SITE/config/sync/"
+  # Show the config changes the import would make, then answer "no".
+  $DRUSH_ASK config:import --source="$PWD/config/sync" --diff --no || true
   exit 0
 fi
 
@@ -42,8 +54,10 @@ fi
 
 $RSYNC web/modules/custom/ "$SITE/web/modules/custom/"
 $RSYNC web/themes/custom/  "$SITE/web/themes/custom/"
-$DRUSH updb
-$DRUSH cr
+mkdir -p "$SITE/config/sync"
+$RSYNC config/sync/        "$SITE/config/sync/"
+# drush deploy = updb, cr, config:import (cim), cr, deploy hooks.
+$DRUSH deploy
 $DRUSH maint:set 0
 echo "Deployed to $1."
 exit

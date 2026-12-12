@@ -1,0 +1,20 @@
+uuid: c64b9186-5f70-4d46-8951-1945605ca98b
+langcode: en
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: timesheet.field_personnel_count
+field_name: field_personnel_count
+entity_type: timesheet
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

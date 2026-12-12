@@ -1,0 +1,25 @@
+uuid: d5ef83db-dff7-4889-9dc1-48e532744fc1
+langcode: de
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - claro_timin
+_core:
+  default_config_hash: xUZI0ZINlfDHlhWyiYqsCYvTLArUexgMhYWgQp6TUbY
+id: claro_timin_sitebranding
+theme: claro_timin
+region: site_branding
+weight: -5
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

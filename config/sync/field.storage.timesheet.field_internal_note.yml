@@ -1,0 +1,19 @@
+uuid: fbe48c23-c336-4d8b-92ea-9efb4b264569
+langcode: en
+status: true
+dependencies:
+  module:
+    - text
+    - timin_timetracking
+id: timesheet.field_internal_note
+field_name: field_internal_note
+entity_type: timesheet
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

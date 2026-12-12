@@ -1,0 +1,22 @@
+uuid: 9bdb34b0-f1eb-4df5-9cc0-939d362e7db3
+langcode: de
+status: true
+dependencies:
+  module:
+    - basic_auth
+    - hal
+    - serialization
+    - timin_timetracking
+_core:
+  default_config_hash: SbKUgH1WypZHWzQVKYMh73-A_w5K5QWRiIBqhJSb3gs
+id: entity.employee
+plugin_id: 'entity:employee'
+granularity: resource
+configuration:
+  methods:
+    - GET
+  formats:
+    - hal_json
+    - json
+  authentication:
+    - basic_auth

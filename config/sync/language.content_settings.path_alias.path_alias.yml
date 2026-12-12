@@ -1,0 +1,11 @@
+uuid: 59ea62b3-859d-41a2-980c-fed0f7c4d48b
+langcode: de
+status: true
+dependencies:
+  module:
+    - path_alias
+id: path_alias.path_alias
+target_entity_type_id: path_alias
+target_bundle: path_alias
+default_langcode: site_default
+language_alterable: false

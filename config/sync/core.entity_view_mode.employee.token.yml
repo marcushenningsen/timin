@@ -1,0 +1,11 @@
+uuid: 8a889479-e5ce-4b92-9ae8-33e422dddd29
+langcode: en
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: employee.token
+label: Token
+description: ''
+targetEntityType: employee
+cache: true

@@ -1,0 +1,20 @@
+uuid: d19fb6f9-2bea-43fe-b387-8f88ee1032bc
+langcode: en
+status: true
+dependencies:
+  module:
+    - language
+  theme:
+    - claro_timin
+id: claro_timin_languageswitcher
+theme: claro_timin
+region: primary_menu
+weight: -3
+provider: null
+plugin: 'language_block:language_interface'
+settings:
+  id: 'language_block:language_interface'
+  label: Language
+  label_display: visible
+  provider: language
+visibility: {  }

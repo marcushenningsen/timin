@@ -1,0 +1,23 @@
+uuid: 1496de50-d391-46cd-9530-9367ffb05c8e
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: C2i-F5nrXuw4ui06OlK5FBlkM6ixDBh9iETLijzkdbg
+id: project.field_abbreviation
+field_name: field_abbreviation
+entity_type: project
+type: string
+settings:
+  max_length: 4
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,18 @@
+uuid: ff99a3dc-11c9-4923-a4e5-ca00fbd4c9f0
+langcode: de
+status: true
+dependencies:
+  module:
+    - menu_link_content
+id: menu_link_content.menu_link_content.description
+field_name: description
+entity_type: menu_link_content
+bundle: menu_link_content
+label: Beschreibung
+description: 'Wird beim Schweben über dem Menülink angezeigt.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

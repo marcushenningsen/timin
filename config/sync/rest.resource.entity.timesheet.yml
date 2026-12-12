@@ -1,0 +1,22 @@
+uuid: 48519415-616e-4689-8734-40257c5926d9
+langcode: de
+status: true
+dependencies:
+  module:
+    - basic_auth
+    - hal
+    - serialization
+    - timin_timetracking
+_core:
+  default_config_hash: 3YMQexHn4jo2UKujDrjfUJlndiVbQPT_sVmJSjXhB6E
+id: entity.timesheet
+plugin_id: 'entity:timesheet'
+granularity: resource
+configuration:
+  methods:
+    - GET
+  formats:
+    - hal_json
+    - json
+  authentication:
+    - basic_auth

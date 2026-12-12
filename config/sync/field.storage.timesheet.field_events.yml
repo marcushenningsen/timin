@@ -1,0 +1,19 @@
+uuid: d979fc62-d977-463b-a829-6a00cfae0c0b
+langcode: de
+status: true
+dependencies:
+  module:
+    - text
+    - timin_timetracking
+id: timesheet.field_events
+field_name: field_events
+entity_type: timesheet
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

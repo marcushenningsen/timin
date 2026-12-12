@@ -1,0 +1,92 @@
+uuid: 6f782a22-9805-41e1-972f-18c096611fab
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.timesheet.timesheet.field_date
+    - field.field.timesheet.timesheet.field_events
+    - field.field.timesheet.timesheet.field_image
+    - field.field.timesheet.timesheet.field_internal_note
+    - field.field.timesheet.timesheet.field_line_count
+    - field.field.timesheet.timesheet.field_personnel_count
+    - field.field.timesheet.timesheet.field_project
+    - field.field.timesheet.timesheet.field_time_sum
+    - image.style.medium
+  module:
+    - datetime
+    - image
+    - text
+    - timin_timetracking
+_core:
+  default_config_hash: tRPhn6auDH75T1pIT28noSTvLmCEbQGKvn4JiuUcrx4
+id: timesheet.timesheet.default
+targetEntityType: timesheet
+bundle: timesheet
+mode: default
+content:
+  field_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium_week
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_events:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_internal_note:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_personnel_count:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_project:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  flag_flag:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  entity_print_view_epub: true
+  entity_print_view_pdf: true
+  entity_print_view_word_docx: true
+  field_line_count: true
+  field_time_sum: true
+  langcode: true
+  name: true
+  status: true
+  user_id: true

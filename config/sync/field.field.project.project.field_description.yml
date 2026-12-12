@@ -1,0 +1,24 @@
+uuid: 4468e6da-f3d9-42ad-a404-56a8e39023af
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.project.field_description
+  module:
+    - text
+    - timin_timetracking
+_core:
+  default_config_hash: 1AkV3041ZuSkdL8UpEEyEYx7NmY-DRV65Ycv7eVrSvo
+id: project.project.field_description
+field_name: field_description
+entity_type: project
+bundle: project
+label: Beschreibung
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

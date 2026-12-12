@@ -1,0 +1,31 @@
+uuid: f49fbf76-171d-4fed-b521-8c7b534df671
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.project.field_works
+    - paragraphs.paragraphs_type.works
+  module:
+    - entity_reference_revisions
+    - timin_timetracking
+id: project.project.field_works
+field_name: field_works
+entity_type: project
+bundle: project
+label: 'Extra Works'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      works: works
+    negate: 0
+    target_bundles_drag_drop:
+      works:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

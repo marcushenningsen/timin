@@ -1,0 +1,76 @@
+uuid: 6ba8acb9-5db0-4a71-a9f5-a008460c7e7b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.timesheet.timesheet.field_date
+    - field.field.timesheet.timesheet.field_events
+    - field.field.timesheet.timesheet.field_image
+    - field.field.timesheet.timesheet.field_internal_note
+    - field.field.timesheet.timesheet.field_line_count
+    - field.field.timesheet.timesheet.field_personnel_count
+    - field.field.timesheet.timesheet.field_project
+    - field.field.timesheet.timesheet.field_time_sum
+    - image.style.thumbnail
+  module:
+    - datetime
+    - image
+    - text
+    - timin_timetracking
+_core:
+  default_config_hash: HS-XnceAcdIIBGlowbH61aYspCJkMMmqvHhjmmSJ0NM
+id: timesheet.timesheet.default
+targetEntityType: timesheet
+bundle: timesheet
+mode: default
+content:
+  field_date:
+    type: datetime_default
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_events:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 4
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 5
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_internal_note:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 4
+      placeholder: ''
+    third_party_settings: {  }
+  field_project:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden:
+  field_line_count: true
+  field_personnel_count: true
+  field_time_sum: true
+  name: true
+  status: true
+  user_id: true

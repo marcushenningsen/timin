@@ -1,0 +1,9 @@
+uuid: 9e9bc961-07f1-45f6-abc1-fa38717d9575
+langcode: en
+status: true
+dependencies: {  }
+id: admin
+label: Admin
+weight: 4
+is_admin: true
+permissions: {  }

@@ -1,0 +1,28 @@
+uuid: 0cbf6702-bf36-465e-b07b-400ee8e3f68d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.project.field_project_employee
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: iQTsRe4Cot2wOte1bvIvdeeKq0Mls2jy5cUTm9AqLso
+id: project.project.field_project_employee
+field_name: field_project_employee
+entity_type: project
+bundle: project
+label: Mitarbeiterzuordnung
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: views
+  handler_settings:
+    view:
+      view_name: employee_reference
+      display_name: entity_reference_1
+      arguments: {  }
+field_type: entity_reference

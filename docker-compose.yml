@@ -22,6 +22,7 @@ services:
       - drupal-root:/opt/drupal
       - ./web/modules/custom:/opt/drupal/web/modules/custom
       - ./web/themes/custom:/opt/drupal/web/themes/custom
+      - ./config:/opt/drupal/config                         # config sync (drush cex/cim)
       - ./php/dev.ini:/usr/local/etc/php/conf.d/zz-dev.ini
     restart: "no"
 

@@ -1,0 +1,22 @@
+uuid: 266963f7-18dd-4437-bd0a-223702a19d87
+langcode: en
+status: true
+dependencies:
+  module:
+    - basic_auth
+    - hal
+    - serialization
+    - timin_timetracking_rest
+_core:
+  default_config_hash: w1K4gkFW2yiR_U-hrDOu-_1rrO8WzPFY8Ar9Wz7mzJc
+id: timesheet_data_resource
+plugin_id: timesheet_data_resource
+granularity: resource
+configuration:
+  methods:
+    - GET
+  formats:
+    - hal_json
+    - json
+  authentication:
+    - basic_auth

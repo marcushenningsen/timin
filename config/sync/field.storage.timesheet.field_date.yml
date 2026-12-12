@@ -1,0 +1,22 @@
+uuid: 7ed64986-0c69-44fe-948f-06b7cdb7f363
+langcode: de
+status: true
+dependencies:
+  module:
+    - datetime
+    - timin_timetracking
+_core:
+  default_config_hash: lR2OvMh93g8ccx97ij8qR4cSeYlmTQMqijpAl17jnbI
+id: timesheet.field_date
+field_name: field_date
+entity_type: timesheet
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

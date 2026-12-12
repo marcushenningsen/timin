@@ -1,0 +1,29 @@
+uuid: ab61251a-12eb-4d2f-b06b-dc86814561fa
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_project
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: otsDS6TfhJyBgUxkt9q8S2MHAWO6wHq0AxHgxK98VTM
+id: timesheet.timesheet.field_project
+field_name: field_project
+entity_type: timesheet
+bundle: timesheet
+label: Projekt
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:project'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: field_abbreviation
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

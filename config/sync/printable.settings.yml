@@ -1,0 +1,70 @@
+_core:
+  default_config_hash: EjzcL1x8n5Tab8DYsbgqaEcvI-aC-JUVWKFM6JBAY9g
+printable_entities:
+  timesheet: timesheet
+  block: '0'
+  file: '0'
+  flagging: '0'
+  menu_link_content: '0'
+  node: '0'
+  path_alias: '0'
+  employee: '0'
+  project: '0'
+  user: '0'
+  paragraph: '0'
+printable_entities_bundles:
+  block:
+    _all: true
+    block: false
+  file:
+    _all: true
+    file: false
+  flagging:
+    _all: true
+    flag: false
+  menu_link_content:
+    _all: true
+    menu_link_content: false
+  node:
+    _all: true
+  path_alias:
+    _all: true
+    path_alias: false
+  employee:
+    _all: true
+    employee: false
+  project:
+    _all: true
+    project: false
+  timesheet:
+    _all: true
+    timesheet: false
+  user:
+    _all: true
+    user: false
+  paragraph:
+    _all: true
+    works: false
+open_target_blank: true
+css_include: themes/claro_timin/css/base/printable.css
+extract_links: none
+link_canonical: true
+save_pdf: false
+pdf_tool: ''
+paper_size: A4
+path_to_binary: ''
+page_orientation: Portrait
+pdf_location: ''
+send_to_printer: true
+close_window: false
+list_attribute: false
+printable_print_link_locations:
+  node: '0'
+  comment: '0'
+  user: '0'
+printable_pdf_link_locations:
+  - ''
+print_pdf_use_xvfb_run: false
+path_to_xvfb_run: ''
+ignore_warnings: false
+exclude_printable_links: false

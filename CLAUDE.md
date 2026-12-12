@@ -1,10 +1,18 @@
 # Timin
 
 ## Layout
-- This repo holds only custom code, mounted into the container:
+- This repo holds only custom code and exported config, mounted into the container:
   - web/modules/custom → /opt/drupal/web/modules/custom
   - web/themes/custom → /opt/drupal/web/themes/custom (theme: claro_timin)
+  - config/sync → /opt/drupal/config/sync (config sync directory, `../config/sync` in settings.php)
 - Core, contrib and vendor live in a Docker volume. Never change them.
+
+## Config management
+- Site config (entity types' fields, displays, roles, REST resources, ...) lives in config/sync and is deployed with `drush deploy` (includes cim).
+- After a config change (UI or Drush): `drush cex -y`, review `git diff config/`, commit together with the code that needs it.
+- Before working on config, `drush config:status` should report no differences; otherwise ask whether to export or import first.
+- Never put secrets in config: passwords/API keys go in `$config[...]` overrides in each environment's settings (locally settings.local.php, e.g. `smtp.settings.smtp_password`).
+- New config shipped by a custom module for existing sites goes in config/sync, not only in the module's config/install or config/optional.
 
 ## Commands (PHP, Composer and Drush are NOT installed on the host)
 - Compose service is `timin_drupal`; start with `docker compose up -d`.

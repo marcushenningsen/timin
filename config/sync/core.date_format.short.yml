@@ -1,0 +1,10 @@
+uuid: 1896c028-56d1-4c17-868b-6f7ec6c4e254
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: AlzeyytA8InBgxIG9H2UDJYs3CG98Zj6yRsDKmlbZwA
+id: short
+label: 'Standard-Datum kurz'
+locked: false
+pattern: 'j. M Y'

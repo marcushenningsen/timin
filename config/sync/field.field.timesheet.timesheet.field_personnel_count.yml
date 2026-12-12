@@ -1,0 +1,24 @@
+uuid: 1f6dc969-c8b8-4f6c-9b72-69b0f64e69fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_personnel_count
+  module:
+    - timin_timetracking
+id: timesheet.timesheet.field_personnel_count
+field_name: field_personnel_count
+entity_type: timesheet
+bundle: timesheet
+label: 'Personnel Count'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

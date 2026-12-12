@@ -8,21 +8,38 @@ Both sites are on the same Strato server, same SSH login:
 | `prod`    | timin.space     | `~/timin.space`     |
 
 `scripts/deploy.sh` fetches the latest code from GitHub into `~/repos/timin`
-and copies `web/modules/custom` and `web/themes/custom` into the chosen site.
-Core, contrib, `vendor/`, `settings.php`, files and the database are not touched.
+and copies `web/modules/custom`, `web/themes/custom` and the exported config
+(`config/sync`) into the chosen site. Core, contrib, `vendor/`, `settings.php`
+and files are not touched. The database changes through update hooks and the
+config import.
+
+## Config management
+
+The config of the site (fields, displays, roles, REST resources, ...) is
+exported to `config/sync` in this repo and imported on deploy:
+
+- Locally: change config in the UI or with Drush, then
+  `drush cex -y`, review `git diff config/` and commit.
+- Deploy: `drush deploy` runs `updb`, `cim` and `cr`. Config changed only on
+  a server (in the UI there) is overwritten. Make config changes locally.
+- Secrets are not exported: they go in `$config[...]` overrides in each
+  site's `settings.local.php` (currently `smtp.settings` → `smtp_password`).
+- Contrib modules come from Composer, not from this repo. A module enabled in
+  `core.extension.yml` must be installed on the server before deploying.
 
 ## Deploying
 
 1. Locally: commit and push to GitHub.
 2. On Strato:
    ```sh
-   ~/repos/timin/scripts/deploy.sh staging --dry-run   # only lists what would change
+   ~/repos/timin/scripts/deploy.sh staging --dry-run   # lists changed files and shows the config diff
    ~/repos/timin/scripts/deploy.sh staging
    ```
 3. Test on dev.timin.space, then the same with `prod`.
 
-A deploy: maintenance mode on → database backup (`drush bb`) → copy code →
-`drush updb` → `drush cr` → maintenance mode off.
+A deploy: check `config_sync_directory` → maintenance mode on → database
+backup (`drush bb`) → copy code and config → `drush deploy` (updb, cim, cr)
+→ maintenance mode off.
 
 If a step fails, the script stops and the site stays in maintenance mode.
 Fix the problem, then deploy again or switch it off by running
@@ -69,3 +86,14 @@ Fix the problem, then deploy again or switch it off by running
    cd ~/timin.space/web && tar czf ~/backups/custom-prod-before-git.tar.gz modules/custom themes/custom
    ```
    In the first dry run, check lines starting with `*deleting`.
+5. Config sync: `settings.php` already sets
+   `$settings['config_sync_directory'] = '../config/sync';` on both sites;
+   `deploy.sh` stops if it points elsewhere. Add the secrets to the site's
+   `web/sites/default/settings.local.php`:
+   ```php
+   $config['smtp.settings']['smtp_password'] = '…';
+   ```
+   The site must have the same site UUID as `config/sync/system.site.yml`
+   (`drush cget system.site uuid`); a site installed separately needs
+   `drush cset system.site uuid <uuid from the file>` once. Then run a dry run
+   and check the config diff before the first real deploy.

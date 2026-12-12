@@ -1,0 +1,13 @@
+uuid: 257f7a83-2f02-4964-8045-1b83599c43b6
+langcode: de
+status: true
+dependencies:
+  module:
+    - flag
+_core:
+  default_config_hash: Z9dGFmjyQgZjDwdsI-Mmgd2tZkUsjYi7cOSUPqjXPtw
+id: flag_delete_flagging
+label: 'Kennzeichnung entfernen'
+type: flagging
+plugin: flag_delete_flagging
+configuration: {  }

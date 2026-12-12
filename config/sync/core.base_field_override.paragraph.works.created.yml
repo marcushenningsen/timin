@@ -1,0 +1,18 @@
+uuid: ce756dc9-1859-4506-9ad9-36e1ac5412ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.works
+id: paragraph.works.created
+field_name: created
+entity_type: paragraph
+bundle: works
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

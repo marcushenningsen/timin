@@ -1,0 +1,48 @@
+uuid: c3626244-734b-477c-bf00-fff8da870175
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.project.project.field_abbreviation
+    - field.field.project.project.field_description
+    - field.field.project.project.field_project_employee
+    - field.field.project.project.field_status2
+    - field.field.project.project.field_works
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: xZhwcKskR49ndLy3Sw_7PIjrV4w7WBHYsILCqmhZE1I
+id: project.project.default
+targetEntityType: project
+bundle: project
+mode: default
+content:
+  field_status2:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: -9
+    region: content
+  name:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: -10
+    region: content
+hidden:
+  entity_print_view_epub: true
+  entity_print_view_pdf: true
+  entity_print_view_word_docx: true
+  field_abbreviation: true
+  field_description: true
+  field_project_employee: true
+  field_works: true
+  langcode: true
+  status: true
+  user_id: true

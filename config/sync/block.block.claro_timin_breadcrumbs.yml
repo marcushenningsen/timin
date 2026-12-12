@@ -1,0 +1,22 @@
+uuid: 0b5cb521-63ce-49f9-8907-9f2925996582
+langcode: de
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - claro_timin
+_core:
+  default_config_hash: dX9eOG2uCRUijqPRLEVJ22I06u5XgrrQj17OHSOV4jY
+id: claro_timin_breadcrumbs
+theme: claro_timin
+region: breadcrumb
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

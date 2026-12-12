@@ -1,0 +1,18 @@
+uuid: 3e22f190-0f1a-4410-9b33-14c630f42f98
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: project.field_status2
+field_name: field_status2
+entity_type: project
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

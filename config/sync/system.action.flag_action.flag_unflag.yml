@@ -1,0 +1,15 @@
+uuid: 724fda08-ef75-41f8-b5ef-b76475ee9519
+langcode: en
+status: true
+dependencies:
+  config:
+    - flag.flag.flag
+  module:
+    - flag
+id: flag_action.flag_unflag
+label: 'Unflag this item'
+type: timesheet
+plugin: 'flag_action:flag_unflag'
+configuration:
+  flag_id: flag
+  flag_action: unflag

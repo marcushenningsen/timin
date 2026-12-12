@@ -1,0 +1,22 @@
+uuid: 413e9646-910c-480f-8ec2-265e2e5458f7
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: uRYl53RurlGR_q5_8RDEgO3tnlfLbuMbJqs35xnt8xI
+id: timesheet.field_line_count
+field_name: field_line_count
+entity_type: timesheet
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

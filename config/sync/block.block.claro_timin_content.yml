@@ -1,0 +1,22 @@
+uuid: 53c51d56-ec9d-4c08-a05a-d39c5f2336c3
+langcode: de
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - claro_timin
+_core:
+  default_config_hash: uVqAe1nPNUUS9ogUNqUGZpFRvQTkTixwkF95Hv6y7Ec
+id: claro_timin_content
+theme: claro_timin
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,11 @@
+uuid: 917eab82-b8a0-46fd-8f23-91bca0fbc061
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: vc6FDzkvT_ab9DUlAQoGbaTWG09h2i_Vo2yaxyz6wpA
+name: Leistungsbereich
+vid: service_type
+description: ''
+weight: 0
+new_revision: false

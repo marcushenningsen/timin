@@ -1,0 +1,16 @@
+uuid: 6ddb1f90-2b0a-4649-af66-5c5da7e365e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - rest.resource.employee_resource
+    - rest.resource.timesheet_data_resource
+  module:
+    - rest
+id: api_user
+label: 'API User'
+weight: 6
+is_admin: false
+permissions:
+  - 'restful get employee_resource'
+  - 'restful get timesheet_data_resource'

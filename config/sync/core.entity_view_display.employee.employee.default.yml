@@ -1,0 +1,51 @@
+uuid: 98e0ac13-36e5-4896-ac4a-6fdff58a8a05
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.employee.employee.field_count_to_personnel
+    - field.field.employee.employee.field_status
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: zSrt8ngdYPf3dFVLS92LeEqmmXs8owuwPeCUfGp8q4c
+id: employee.employee.default
+targetEntityType: employee
+bundle: employee
+mode: default
+content:
+  field_count_to_personnel:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: -8
+    region: content
+  field_status:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: -9
+    region: content
+  name:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: -10
+    region: content
+hidden:
+  entity_print_view_epub: true
+  entity_print_view_pdf: true
+  entity_print_view_word_docx: true
+  langcode: true
+  status: true
+  user_id: true

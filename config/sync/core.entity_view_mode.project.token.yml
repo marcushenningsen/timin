@@ -1,0 +1,11 @@
+uuid: a8fdfa6a-39f8-48ee-a10e-205d7b6dc8ce
+langcode: en
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: project.token
+label: Token
+description: ''
+targetEntityType: project
+cache: true

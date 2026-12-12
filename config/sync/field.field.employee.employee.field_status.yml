@@ -1,0 +1,24 @@
+uuid: e98c8518-d76a-4dae-99c6-6ccbddcb81b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.employee.field_status
+  module:
+    - timin_timetracking
+id: employee.employee.field_status
+field_name: field_status
+entity_type: employee
+bundle: employee
+label: Status
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Aktiv
+  off_label: Inaktiv
+field_type: boolean

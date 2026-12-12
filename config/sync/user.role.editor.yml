@@ -1,0 +1,44 @@
+uuid: 7f3eb7d8-715a-4f6a-a31a-2144d2ff2e91
+langcode: de
+status: true
+dependencies:
+  config:
+    - rest.resource.employee_resource
+    - rest.resource.timesheet_data_resource
+  module:
+    - editablefields
+    - node
+    - paragraphs
+    - rest
+    - simple_image_rotate
+    - timin_timetracking
+_core:
+  default_config_hash: MbiNXRKaH8BbwqY6xfCWN0ew-rjE-CpuEaYwro2yrxc
+id: editor
+label: Editor
+weight: 2
+is_admin: false
+permissions:
+  - 'access content overview'
+  - 'access user profiles'
+  - 'add employee entities'
+  - 'add project entities'
+  - 'add timesheet entities'
+  - 'administer nodes'
+  - 'clone timesheet entities'
+  - 'delete all revisions'
+  - 'delete employee entities'
+  - 'delete project entities'
+  - 'delete timesheet entities'
+  - 'edit employee entities'
+  - 'edit project entities'
+  - 'edit timesheet entities'
+  - 'restful get employee_resource'
+  - 'restful get timesheet_data_resource'
+  - 'revert all revisions'
+  - 'rotate images'
+  - 'use editablefields'
+  - 'view all revisions'
+  - 'view own unpublished content'
+  - 'view unpublished paragraphs'
+  - 'view user email addresses'

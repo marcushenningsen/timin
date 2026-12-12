@@ -1,0 +1,22 @@
+uuid: 0dfd55f0-6986-43da-8cb1-11d0a0f7cb79
+langcode: de
+status: true
+dependencies:
+  module:
+    - flag
+    - system
+    - timin_timetracking
+_core:
+  default_config_hash: dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access content'
+  - 'change own username'
+  - 'flag flag'
+  - 'unflag flag'
+  - 'view employee entities'
+  - 'view project entities'
+  - 'view timesheet entities'

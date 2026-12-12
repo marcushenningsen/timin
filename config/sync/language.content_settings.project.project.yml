@@ -1,0 +1,11 @@
+uuid: 459adca9-8a5e-420e-ac2d-012a621bada7
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: project.project
+target_entity_type_id: project
+target_bundle: project
+default_langcode: zxx
+language_alterable: false

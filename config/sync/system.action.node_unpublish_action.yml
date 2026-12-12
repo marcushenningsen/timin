@@ -1,0 +1,13 @@
+uuid: eb8faa43-bfd3-4180-a216-c24e1ec92e7a
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: C7X8h9FWlwkQ9y5mnU2JzgaZICAdc6HFbPVbhvjlAYE
+id: node_unpublish_action
+label: 'Veröffentlichung des Inhalts zurücknehmen'
+type: node
+plugin: 'entity:unpublish_action:node'
+configuration: {  }

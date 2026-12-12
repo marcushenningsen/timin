@@ -1,0 +1,22 @@
+uuid: de449229-9923-4607-bd8c-f67e81e3bddd
+langcode: de
+status: true
+dependencies:
+  theme:
+    - claro_timin
+_core:
+  default_config_hash: jmu5O5FL8tUSzzcnakxs512hRNb23FwvkM5bMsz-j94
+id: claro_timin_primary_local_tasks
+theme: claro_timin
+region: page_title
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

@@ -1,0 +1,10 @@
+uuid: 20c52179-c314-4903-a95c-8c98b4504466
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: Hauptmenü
+description: 'Das Hauptmenü mit mindestens allen Einstiegsseiten'
+locked: true

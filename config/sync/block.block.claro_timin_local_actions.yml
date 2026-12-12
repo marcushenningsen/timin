@@ -1,0 +1,20 @@
+uuid: 23b09b7c-12a7-48f9-9b1c-b15e6a527f78
+langcode: de
+status: true
+dependencies:
+  theme:
+    - claro_timin
+_core:
+  default_config_hash: 2LFvFJ37WTrTJKlJmTnvfrP6XpC2KjA3bFX00TaAjBo
+id: claro_timin_local_actions
+theme: claro_timin
+region: content
+weight: -3
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

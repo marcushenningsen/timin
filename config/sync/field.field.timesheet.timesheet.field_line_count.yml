@@ -1,0 +1,26 @@
+uuid: beb539c2-320c-478f-b982-ea259147ac65
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_line_count
+  module:
+    - timin_timetracking
+_core:
+  default_config_hash: hOcZ_B4u7znJwr98x47F8QZKkGTNPxKILIgNWLCEXIU
+id: timesheet.timesheet.field_line_count
+field_name: field_line_count
+entity_type: timesheet
+bundle: timesheet
+label: 'Anzahl Zeilen'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

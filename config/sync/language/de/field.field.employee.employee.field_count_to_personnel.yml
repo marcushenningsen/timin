@@ -1,0 +1,4 @@
+label: 'Zu Personal zählen'
+settings:
+  on_label: Ja
+  off_label: Nein

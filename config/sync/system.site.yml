@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: l58O_yEXSo-SeJi19LXdzTU1tNJG3lmnIhCitRkM1tk
+langcode: de
+uuid: b039304e-e0c7-49d5-9162-132c3cd1d3a3
+name: Timin
+mail: info@timin.space
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /timesheets
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: de
+mail_notification: ''

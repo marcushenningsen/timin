@@ -1,0 +1,23 @@
+uuid: b9829074-97ca-4c37-80c5-932a1ebec4ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.works.field_description
+    - field.field.paragraph.works.field_name
+    - paragraphs.paragraphs_type.works
+id: paragraph.works.default
+targetEntityType: paragraph
+bundle: works
+mode: default
+content:
+  field_name:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_description: true

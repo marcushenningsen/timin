@@ -1,0 +1,11 @@
+uuid: e3ddff79-8708-407a-b03d-0f107bd4b127
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 3UIiYanpaojRQR_MLcmaOBTXo5mH-T4CGoTEmr7Rv2M
+id: entire_site
+label: 'Gesamte Website (nicht verwenden)'
+type: EntireSite
+config:
+  name: 'Entire Site (do not use)'

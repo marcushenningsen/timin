@@ -1,0 +1,22 @@
+uuid: 1a476f79-15cc-493a-8cfd-f13efa3c0d4e
+langcode: de
+status: false
+dependencies:
+  module:
+    - basic_auth
+    - hal
+    - node
+    - serialization
+_core:
+  default_config_hash: 6ONvVCbif1qZnRfa8XmPzMwNKLDhF6K7eTrTgIVtP5E
+id: entity.node
+plugin_id: 'entity:node'
+granularity: resource
+configuration:
+  methods:
+    - GET
+  formats:
+    - hal_json
+    - json
+  authentication:
+    - basic_auth

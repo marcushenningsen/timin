@@ -1,0 +1,24 @@
+uuid: 10fb5138-7ab3-4d86-bb0e-bb38c7787528
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.employee.field_count_to_personnel
+  module:
+    - timin_timetracking
+id: employee.employee.field_count_to_personnel
+field_name: field_count_to_personnel
+entity_type: employee
+bundle: employee
+label: 'Count to Personnel'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

@@ -1,0 +1,11 @@
+uuid: 4ac103fb-3545-4e14-84c7-635d22fa4d42
+langcode: de
+status: true
+dependencies:
+  module:
+    - timin_timetracking
+id: employee.employee
+target_entity_type_id: employee
+target_bundle: employee
+default_langcode: zxx
+language_alterable: false

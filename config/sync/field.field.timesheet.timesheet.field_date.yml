@@ -1,0 +1,26 @@
+uuid: be3dd809-42dd-480d-b67f-94c95e46445a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.timesheet.field_date
+  module:
+    - datetime
+    - timin_timetracking
+_core:
+  default_config_hash: 6c8MXS087nslmQ3PgzFB9sGPmFrvTFo7eo_fvmKl7cQ
+id: timesheet.timesheet.field_date
+field_name: field_date
+entity_type: timesheet
+bundle: timesheet
+label: Datum
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,21 @@
+uuid: 5211d4ac-328b-43c7-8e89-fb24724dc48c
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - paragraphs
+    - timin_timetracking
+id: project.field_works
+field_name: field_works
+entity_type: project
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

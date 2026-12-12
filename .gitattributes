@@ -1,2 +1,5 @@
 # Shell scripts run on Linux (Strato) and must keep LF line endings.
 *.sh text eol=lf
+
+# Exported Drupal config is read by Drush in Linux containers and on Strato.
+config/** text eol=lf

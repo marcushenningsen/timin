@@ -1,0 +1,16 @@
+uuid: 1bfa3930-8792-47d2-a00d-d4d0ea3dde58
+langcode: de
+status: false
+dependencies:
+  module:
+    - node
+  enforced:
+    module:
+      - printable
+_core:
+  default_config_hash: ixCuR5U6Q6-4dIvMWUP6wWwkolzJaDQWuQrer5YJjT4
+id: node.printable
+label: printable
+description: ''
+targetEntityType: node
+cache: true
